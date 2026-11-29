@@ -1,11 +1,12 @@
 # Capital Access Newsletter
-**Volume 47 | November 27, 2026**
+**Volume 47 | November 29, 2026**
 
 ---
 
 ## Opening
 
 [PLACEHOLDER: Billy writes opening — 0 deals totaling ~$0M
++ $376000M in new fund capital.
 Theme ideas: ___, current events tie-in, ecosystem observation.]
 
 ---
@@ -18,14 +19,14 @@ Theme ideas: ___, current events tie-in, ecosystem observation.]
 
 ## Fund News
 
-### Monroe Capital | Not specified
+### First Trust Advisors L.P. — Various Funds | $376B
 
-**Sector:** Private credit markets across various strategies, including direct lending, technology finance, venture debt, alternative credit solutions, structured credit, real estate and equity.
+**Sector:** Investment services including unit investment trusts, ETFs, closed-end funds, mutual funds, and separate managed accounts.
 
-Monroe Capital has been named to Inc.’s 2026 Founder-Friendly Investors List, recognizing its commitment to supporting founder-led businesses. The firm has invested over $7.7 billion in such companies since its inception.
+First Trust Advisors L.P. provides a variety of investment services and has collective assets under management of approximately $376 billion as of October 31, 2026.
 
-**Close Date:** 2026-10-29
-**Source:** [KBRA Affirms the Ratings for Monroe Capital Income Plus ABS Funding II, LLC](https://www.kbra.com/publications/fzFkZbvC/kbra-affirms-the-ratings-for-monroe-capital-income-plus-abs-funding-ii-llc)
+**Close Date:** 2026-10-31
+**Source:** [First Trust Advisors L.P. Announces Distributions for Exchange-Traded Funds](https://newsfilter.io/articles/first-trust-advisors-l-p-announces-distributions-for-exchange-traded-funds-e4b59886f54d58639604ee749790695d) | [First Trust Advisors L.P. Announces Distributions for Exchange-Traded Funds](https://finance.yahoo.com/markets/options/articles/first-trust-advisors-l-p-183000037.html)
 
 ---
 
@@ -55,11 +56,11 @@ Know a founder who should see this? Forward it.
 ## Sources
 
 **Fund Closes:**
-- [Monroe Capital Named to Inc.’s 2026 Founder-Friendly Investors List](https://www.businesswire.com/news/home/20261029645696/en/Monroe-Capital-Named-to-Inc.s-2026-Founder-Friendly-Investors-List) [BROKEN]
-- [KBRA Affirms the Ratings for Monroe Capital Income Plus ABS Funding II, LLC](https://www.kbra.com/publications/fzFkZbvC/kbra-affirms-the-ratings-for-monroe-capital-income-plus-abs-funding-ii-llc)
-- [Form 8K Monroe Capital Enhanced Corporate Lending Fund For](https://uk.investing.com/news/stock-market-news/form-8k-monroe-capital-enhanced-corporate-lending-fund-for-9-november-93CH-4969074) [BROKEN]
+- [First Trust Advisors L.P. Announces Distributions for Exchange-Traded Funds](https://www.businesswire.com/news/home/20261127251324/en/First-Trust-Advisors-L.P.-Announces-Distributions-for-Exchange-Traded-Funds) [BROKEN]
+- [First Trust Advisors L.P. Announces Distributions for Exchange-Traded Funds](https://newsfilter.io/articles/first-trust-advisors-l-p-announces-distributions-for-exchange-traded-funds-e4b59886f54d58639604ee749790695d)
+- [First Trust Advisors L.P. Announces Distributions for Exchange-Traded Funds](https://finance.yahoo.com/markets/options/articles/first-trust-advisors-l-p-183000037.html)
 
 ---
 
-*Vol. 47 | Research edition*
+*Vol. 47 | Research edition | $376000M+ in new fund capital*
 *Author: Billy Ndizeye*

@@ -1,6 +1,6 @@
 # Research Notes — 2026-W48
-*Generated: 2026-11-27T02:01:02.045Z*
-*Window: 2026-11-20 to 2026-11-27 (deals) | 2026-10-23 to 2026-11-27 (funds)*
+*Generated: 2026-11-29T00:11:25.190Z*
+*Window: 2026-11-22 to 2026-11-29 (deals) | 2026-10-25 to 2026-11-29 (funds)*
 
 ## Web-Discovered Deals (0)
 
@@ -12,15 +12,15 @@
 
 ## Fund News (1)
 
-### Monroe Capital — Not specified ✅
-- **Manager:** Monroe Capital LLC
-- **Strategy:** Private credit markets across various strategies, including direct lending, technology finance, venture debt, alternative credit solutions, structured credit, real estate and equity.
-- **Close date:** 2026-10-29
-- **Description:** Monroe Capital has been named to Inc.’s 2026 Founder-Friendly Investors List, recognizing its commitment to supporting founder-led businesses. The firm has invested over $7.7 billion in such companies since its inception.
+### First Trust Advisors L.P. — Various Funds — $376B ✅
+- **Manager:** First Trust Advisors L.P.
+- **Strategy:** Investment services including unit investment trusts, ETFs, closed-end funds, mutual funds, and separate managed accounts.
+- **Close date:** 2026-10-31
+- **Description:** First Trust Advisors L.P. provides a variety of investment services and has collective assets under management of approximately $376 billion as of October 31, 2026.
 - **Sources (3):**
-  - [Monroe Capital Named to Inc.’s 2026 Founder-Friendly Investors List](https://www.businesswire.com/news/home/20261029645696/en/Monroe-Capital-Named-to-Inc.s-2026-Founder-Friendly-Investors-List) [BROKEN LINK]
-  - [KBRA Affirms the Ratings for Monroe Capital Income Plus ABS Funding II, LLC](https://www.kbra.com/publications/fzFkZbvC/kbra-affirms-the-ratings-for-monroe-capital-income-plus-abs-funding-ii-llc)
-  - [Form 8K Monroe Capital Enhanced Corporate Lending Fund For](https://uk.investing.com/news/stock-market-news/form-8k-monroe-capital-enhanced-corporate-lending-fund-for-9-november-93CH-4969074) [BROKEN LINK]
+  - [First Trust Advisors L.P. Announces Distributions for Exchange-Traded Funds](https://www.businesswire.com/news/home/20261127251324/en/First-Trust-Advisors-L.P.-Announces-Distributions-for-Exchange-Traded-Funds) [BROKEN LINK]
+  - [First Trust Advisors L.P. Announces Distributions for Exchange-Traded Funds](https://newsfilter.io/articles/first-trust-advisors-l-p-announces-distributions-for-exchange-traded-funds-e4b59886f54d58639604ee749790695d)
+  - [First Trust Advisors L.P. Announces Distributions for Exchange-Traded Funds](https://finance.yahoo.com/markets/options/articles/first-trust-advisors-l-p-183000037.html)
 
 ## Upcoming Deadlines (0)
 
