@@ -36,5 +36,5 @@
 8. Final polish → publish to Substack
 
 ---
-*Generated: 2026-12-04T09:51:44.585Z*
+*Generated: 2026-12-06T00:43:59.423Z*
 *Agent version: 1.0.0*

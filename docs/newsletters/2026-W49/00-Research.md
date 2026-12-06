@@ -1,6 +1,6 @@
 # Research Notes — 2026-W49
-*Generated: 2026-12-04T09:51:44.586Z*
-*Window: 2026-11-27 to 2026-12-04 (deals) | 2026-10-30 to 2026-12-04 (funds)*
+*Generated: 2026-12-06T00:43:59.423Z*
+*Window: 2026-11-29 to 2026-12-06 (deals) | 2026-11-01 to 2026-12-06 (funds)*
 
 ## Web-Discovered Deals (0)
 
@@ -12,14 +12,14 @@
 
 ## Fund News (1)
 
-### GTCR Fund XV — $15.7B ✅
+### GTCR Fund X — $15.7B ✅
 - **Manager:** GTCR
 - **Strategy:** Private equity — business & consumer services, financial services & technology, healthcare, technology, media & telecommunications
 - **Close date:** 2026-11-30
-- **Description:** GTCR announced the final close of its Fund XV with approximately $15.7 billion in aggregate commitments, surpassing its target of $13.5 billion. The fund will focus on transformative growth in various sectors.
+- **Description:** GTCR has successfully closed its latest flagship fund, raising $15.7 billion in just seven months. The fund will focus on various sectors including business services, healthcare, and technology.
 - **Sources (2):**
   - [GTCR closes investment fund with $15.7B in commitments](https://www.chicagobusiness.com/banking-finance/ccb-gtcr-closes-investment-fund-20261130) [BROKEN LINK]
-  - [GTCR Announces $15.7 billion Fund XV](https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html)
+  - [GTCR’s $15.7B fund highlights the gap between the best performers and the rest](https://pitchbook.com/news/articles/gtcrs-15-7b-fund-highlights-the-gap-between-the-best-performers-and-the-rest) [BROKEN LINK]
 
 ## Upcoming Deadlines (0)
 
