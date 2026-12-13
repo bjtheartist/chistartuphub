@@ -1,11 +1,12 @@
 # Capital Access Newsletter
-**Volume 49 | December 11, 2026**
+**Volume 49 | December 13, 2026**
 
 ---
 
 ## Opening
 
 [PLACEHOLDER: Billy writes opening — 0 deals totaling ~$0M
++ $31400M in new fund capital.
 Theme ideas: ___, current events tie-in, ecosystem observation.]
 
 ---
@@ -18,7 +19,25 @@ Theme ideas: ___, current events tie-in, ecosystem observation.]
 
 ## Fund News
 
-[PLACEHOLDER: Billy adds fund news from research notes or network intel]
+### GTCR Fund | $15.7 billion
+
+**Sector:** Private equity — buyouts
+
+GTCR announced the final close of a $15.7 billion fund raised in just seven months, capitalizing on favorable buying opportunities in the current market.
+
+**Close Date:** 2026-12-12
+**Source:** [GTCR Closes Fund XV at About $15.7 Billion, Beating Its $13.5 Billion Target in Seven Months](https://www.vcpost.com/articles/131179/20261202/gtcr-closes-fund-xv-about-157-billion-beating-its-135-billion-target-seven-months.htm) | [GTCR Announces $15.7 billion Fund XV](https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html)
+
+---
+
+### GTCR Fund X | $15.7B
+
+**Sector:** Private equity — business & consumer services, financial services & technology, healthcare, technology, media & telecommunications
+
+GTCR has successfully closed its latest flagship fund, raising $15.7 billion in just seven months. The fund will focus on various sectors including business services and healthcare, highlighting the firm's strong performance in the private equity space.
+
+**Close Date:** 2026-12-13
+**Source:** [GTCR Announces $15.7 billion Fund XV](https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html)
 
 ---
 
@@ -51,7 +70,14 @@ Know a founder who should see this? Forward it.
 
 ## Sources
 
+**Fund Closes:**
+- [LPs should resist the urge to pause commitments](https://pitchbook.com/news/articles/lps-should-resist-the-urge-to-pause-commitments) [BROKEN]
+- [GTCR Closes Fund XV at About $15.7 Billion, Beating Its $13.5 Billion Target in Seven Months](https://www.vcpost.com/articles/131179/20261202/gtcr-closes-fund-xv-about-157-billion-beating-its-135-billion-target-seven-months.htm)
+- [GTCR Announces $15.7 billion Fund XV](https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html)
+- [GTCR’s $15.7B fund highlights the gap between the best performers and the rest](https://pitchbook.com/news/articles/gtcrs-15-7b-fund-highlights-the-gap-between-the-best-performers-and-the-rest) [BROKEN]
+- [GTCR closes oversubscribed $15.7bn Fund XV as it weighs Global Payments bid](https://peinsights.substack.com/p/gtcr-closes-oversubscribed-157bn) [BROKEN]
+
 ---
 
-*Vol. 49 | Research edition*
+*Vol. 49 | Research edition | $31400M+ in new fund capital*
 *Author: Billy Ndizeye*

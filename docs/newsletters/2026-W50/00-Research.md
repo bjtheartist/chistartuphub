@@ -1,6 +1,6 @@
 # Research Notes — 2026-W50
-*Generated: 2026-12-11T09:33:23.954Z*
-*Window: 2026-12-04 to 2026-12-11 (deals) | 2026-11-06 to 2026-12-11 (funds)*
+*Generated: 2026-12-13T07:50:29.491Z*
+*Window: 2026-12-06 to 2026-12-13 (deals) | 2026-11-08 to 2026-12-13 (funds)*
 
 ## Web-Discovered Deals (0)
 
@@ -10,9 +10,27 @@
 
 *No Form D filings in window.*
 
-## Fund News (0)
+## Fund News (2)
 
-*No fund closes found.*
+### GTCR Fund — $15.7 billion ✅
+- **Manager:** GTCR
+- **Strategy:** Private equity — buyouts
+- **Close date:** 2026-12-12
+- **Description:** GTCR announced the final close of a $15.7 billion fund raised in just seven months, capitalizing on favorable buying opportunities in the current market.
+- **Sources (3):**
+  - [LPs should resist the urge to pause commitments](https://pitchbook.com/news/articles/lps-should-resist-the-urge-to-pause-commitments) [BROKEN LINK]
+  - [GTCR Closes Fund XV at About $15.7 Billion, Beating Its $13.5 Billion Target in Seven Months](https://www.vcpost.com/articles/131179/20261202/gtcr-closes-fund-xv-about-157-billion-beating-its-135-billion-target-seven-months.htm)
+  - [GTCR Announces $15.7 billion Fund XV](https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html)
+
+### GTCR Fund X — $15.7B ✅
+- **Manager:** GTCR
+- **Strategy:** Private equity — business & consumer services, financial services & technology, healthcare, technology, media & telecommunications
+- **Close date:** 2026-12-13
+- **Description:** GTCR has successfully closed its latest flagship fund, raising $15.7 billion in just seven months. The fund will focus on various sectors including business services and healthcare, highlighting the firm's strong performance in the private equity space.
+- **Sources (3):**
+  - [GTCR’s $15.7B fund highlights the gap between the best performers and the rest](https://pitchbook.com/news/articles/gtcrs-15-7b-fund-highlights-the-gap-between-the-best-performers-and-the-rest) [BROKEN LINK]
+  - [GTCR Announces $15.7 billion Fund XV](https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html)
+  - [GTCR closes oversubscribed $15.7bn Fund XV as it weighs Global Payments bid](https://peinsights.substack.com/p/gtcr-closes-oversubscribed-157bn) [BROKEN LINK]
 
 ## Upcoming Deadlines (1)
 

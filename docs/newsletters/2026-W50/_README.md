@@ -13,7 +13,7 @@
 | Verified deals | 0 |
 | Single-source deals (needs review) | 0 |
 | SEC EDGAR filings | 0 |
-| Fund news items | 0 |
+| Fund news items | 2 |
 | Upcoming deadlines | 1 |
 | Chicago rolling programs | 213 |
 | Pipeline errors | 6 |
@@ -36,5 +36,5 @@
 8. Final polish → publish to Substack
 
 ---
-*Generated: 2026-12-11T09:33:23.954Z*
+*Generated: 2026-12-13T07:50:29.491Z*
 *Agent version: 1.0.0*
