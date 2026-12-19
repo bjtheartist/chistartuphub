@@ -1,5 +1,5 @@
 # Fact-Check Log
-*Generated: 2026-12-17T22:40:13.533Z*
+*Generated: 2026-12-19T21:50:33.700Z*
 
 ## Summary
 - Deals: 0 verified (2+ sources), 0 single-source
@@ -10,13 +10,13 @@
 
 | Fund | Size | Sources | Status |
 |------|------|---------|--------|
+| Keystone Capital Origins Fund I | $270M | 3 | ✅ |
 | GTCR Fund | $15.7B | 3 | ✅ |
-| GTCR Fund X | $15.7B | 3 | ✅ |
-| First Trust Advisors L.P. — FT Vest U.S. Equity Buffer & Premium Income ETF | $376B | 3 | ✅ |
+| Adams Street Global Fund | $1.1B | 3 | ✅ |
 
 ## ❌ Broken Links
 
+- https://www.morningstar.com/news/pr-newswire/20261207cg13195/keystone-capital-closes-origins-fund-i-above-target-building-on-its-independent-sponsor-roots — "Keystone Capital Closes Origins Fund I Above Target, Building on Its Independent Sponsor Roots | Morningstar"
 - https://www.chicagobusiness.com/banking-finance/ccb-gtcr-closes-investment-fund-20261130 — "GTCR closes investment fund with $15.7B in commitments"
-- https://pitchbook.com/news/articles/gtcrs-15-7b-fund-highlights-the-gap-between-the-best-performers-and-the-rest — "GTCR's $15.7B fund highlights the gap between the best performers and the rest"
-- https://www.businesswire.com/news/home/20261217069912/en/First-Trust-Advisors-L.P.-Announces-Distribution-for-FT-Vest-U.S.-Equity-Buffer-Premium-Income-ETF---December — "First Trust Advisors L.P. Announces Distribution for FT Vest U.S. Equity Buffer & Premium Income ETF - December"
-- https://www.businesswire.com/news/home/20261119436694/en/First-Trust-Advisors-L.P.-Announces-Distributions-for-Exchange-Traded-Funds — "First Trust Advisors L.P. Announces Distributions for Exchange-Traded ..."
+- https://pitchbook.com/news/articles/gtcrs-15-7b-fund-highlights-the-gap-between-the-best-performers-and-the-rest — "GTCR's $15.7B fund highlights the gap between the best performers and the rest - PitchBook"
+- https://www.chicagobusiness.com/banking-finance/ccb-adams-street-global-fund-raise-20261214 — "Adams Street raises $1.1 billion for private equity fund"

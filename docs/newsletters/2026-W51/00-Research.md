@@ -1,6 +1,6 @@
 # Research Notes — 2026-W51
-*Generated: 2026-12-17T22:40:13.532Z*
-*Window: 2026-12-10 to 2026-12-17 (deals) | 2026-11-12 to 2026-12-17 (funds)*
+*Generated: 2026-12-19T21:50:33.698Z*
+*Window: 2026-12-12 to 2026-12-19 (deals) | 2026-11-14 to 2026-12-19 (funds)*
 
 ## Web-Discovered Deals (0)
 
@@ -12,35 +12,35 @@
 
 ## Fund News (3)
 
+### Keystone Capital Origins Fund I — $270M ✅
+- **Manager:** Keystone Capital Management, LP
+- **Strategy:** Private equity — lower middle market
+- **Close date:** 2026-12-07
+- **Description:** Keystone Capital Management, LP has successfully closed its first and final closing of Keystone Capital Origins Fund I, LP with $270 million in total capital commitments, exceeding its target of $175 million. The fund focuses on partnering with independent sponsors to acquire lower middle market businesses.
+- **Sources (3):**
+  - [Keystone Capital Closes Origins Fund I Above Target](https://www.prnewswire.com/news-releases/keystone-capital-closes-origins-fund-i-above-target-building-on-its-independent-sponsor-roots-302958644.html)
+  - [Keystone Capital Closes Origins Fund I Above Target, Building on Its Independent Sponsor Roots | Morningstar](https://www.morningstar.com/news/pr-newswire/20261207cg13195/keystone-capital-closes-origins-fund-i-above-target-building-on-its-independent-sponsor-roots) [BROKEN LINK]
+  - [Kirkland Advises Keystone Capital on Close of Origins Fund I Above Target | News | Kirkland & Ellis LLP](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-keystone-capital-on-close-of-origins-fund-i-above-target)
+
 ### GTCR Fund — $15.7B ✅
 - **Manager:** GTCR
-- **Strategy:** Private equity — buyouts
+- **Strategy:** Private equity
 - **Close date:** 2026-11-30
-- **Description:** GTCR has successfully closed its latest investment fund with $15.7 billion in commitments, raised in just seven months, capitalizing on favorable market conditions for acquisitions.
+- **Description:** GTCR has closed a significant investment fund with $15.7 billion in commitments, marking a major milestone for the firm. The fund will focus on various sectors, leveraging GTCR's extensive experience in private equity.
 - **Sources (3):**
   - [GTCR closes investment fund with $15.7B in commitments](https://www.chicagobusiness.com/banking-finance/ccb-gtcr-closes-investment-fund-20261130) [BROKEN LINK]
-  - [GTCR raised $15.7 billion in seven months. The deal it wants costs $50 billion.](https://www.notveryprivateequity.com/gtcr-raised-15-7-billion-in-seven-months-the-deal-it-wants-costs-50-billion)
-  - [GTCR LLC](https://tavily.com/knowledge/company/ZBsfe9ukKaaa)
+  - [GTCR Announces $15.7 billion Fund XV](https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html)
+  - [GTCR's $15.7B fund highlights the gap between the best performers and the rest - PitchBook](https://pitchbook.com/news/articles/gtcrs-15-7b-fund-highlights-the-gap-between-the-best-performers-and-the-rest) [BROKEN LINK]
 
-### GTCR Fund X — $15.7B ✅
-- **Manager:** GTCR
-- **Strategy:** Private equity — business & consumer services, financial services & technology, healthcare, technology, media & telecommunications
-- **Close date:** 2026-11-12
-- **Description:** GTCR has rounded out fundraising on its latest flagship fund after just seven months in the market, highlighting the widening gap in fortunes between the top-performing firms and the rest.
+### Adams Street Global Fund — $1.1B ✅
+- **Manager:** Adams Street Partners
+- **Strategy:** Private equity
+- **Close date:** 2026-12-14
+- **Description:** Adams Street Partners has successfully raised $1.1 billion for its latest global fund, which will be deployed across various private equity strategies. This fund reflects the firm's strong position in the market.
 - **Sources (3):**
-  - [GTCR's $15.7B fund highlights the gap between the best performers and the rest](https://pitchbook.com/news/articles/gtcrs-15-7b-fund-highlights-the-gap-between-the-best-performers-and-the-rest) [BROKEN LINK]
-  - [GTCR raised $15.7 billion in seven months. The deal it wants costs $50 billion.](https://www.notveryprivateequity.com/gtcr-raised-15-7-billion-in-seven-months-the-deal-it-wants-costs-50-billion)
-  - [GTCR LLC](https://tavily.com/knowledge/company/ZBsfe9ukKaaa)
-
-### First Trust Advisors L.P. — FT Vest U.S. Equity Buffer & Premium Income ETF — $376B ✅
-- **Manager:** First Trust Advisors L.P.
-- **Strategy:** Investment services including ETFs and mutual funds
-- **Close date:** 2026-12-17
-- **Description:** First Trust Advisors L.P. provides a variety of investment services and has collective assets under management of approximately $376 billion as of October 31, 2026.
-- **Sources (3):**
-  - [First Trust Advisors L.P. Announces Distribution for FT Vest U.S. Equity Buffer & Premium Income ETF - December](https://www.businesswire.com/news/home/20261217069912/en/First-Trust-Advisors-L.P.-Announces-Distribution-for-FT-Vest-U.S.-Equity-Buffer-Premium-Income-ETF---December) [BROKEN LINK]
-  - [Envestnet Custom Model Solutions Gives RIAs a White-Labeled Path to Outsourced Model Management | Envestnet](https://www.envestnet.com/newsroom/press-releases/envestnet-custom-model-solutions-gives-rias-white-labeled-path-outsourced)
-  - [First Trust Advisors L.P. Announces Distributions for Exchange-Traded ...](https://www.businesswire.com/news/home/20261119436694/en/First-Trust-Advisors-L.P.-Announces-Distributions-for-Exchange-Traded-Funds) [BROKEN LINK]
+  - [Adams Street raises $1.1 billion for private equity fund](https://www.chicagobusiness.com/banking-finance/ccb-adams-street-global-fund-raise-20261214) [BROKEN LINK]
+  - [Adams Street Closes 2026 Global Fund Program With $1.1 Billion in Commitments](https://finance.yahoo.com/markets/stocks/articles/adams-street-closes-2026-global-140000980.html)
+  - [Adams Street closes 2026 Global Fund Program at $1.1B | Dealroom News](https://dealroom.co/news/181679-adams-street-closes-2026-global-fund-program-at-1-1b)
 
 ## Upcoming Deadlines (1)
 
