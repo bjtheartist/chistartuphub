@@ -1,6 +1,6 @@
 # Research Notes — 2026-W52
-*Generated: 2026-12-24T23:20:43.924Z*
-*Window: 2026-12-17 to 2026-12-24 (deals) | 2026-11-19 to 2026-12-24 (funds)*
+*Generated: 2026-12-26T22:35:11.172Z*
+*Window: 2026-12-19 to 2026-12-26 (deals) | 2026-11-21 to 2026-12-26 (funds)*
 
 ## Web-Discovered Deals (0)
 
@@ -10,37 +10,27 @@
 
 *No Form D filings in window.*
 
-## Fund News (3)
+## Fund News (2)
 
 ### GTCR Fund X — $15.7B ✅
 - **Manager:** GTCR
 - **Strategy:** Private equity — business & consumer services, financial services & technology, healthcare, technology, media & telecommunications
 - **Close date:** 2026-11-30
-- **Description:** GTCR has successfully closed its latest flagship fund, raising $15.7 billion in just seven months. The fund will focus on various sectors including healthcare and technology.
+- **Description:** GTCR has rounded out fundraising on its latest flagship fund after just seven months in the market, highlighting the widening gap in fortunes between the top-performing firms and the rest. The fund will invest across several sectors including healthcare and technology.
 - **Sources (3):**
   - [GTCR closes investment fund with $15.7B in commitments](https://www.chicagobusiness.com/banking-finance/ccb-gtcr-closes-investment-fund-20261130) [BROKEN LINK]
   - [GTCR Closes $15.7B Fund XV, Overshooting $13.5B Target — Deal Announcements](https://dealannouncements.com/articles/gtcr-closes-15-7bn-fund-xv-overshooting-13-5bn-target)
-  - [GTCR - Portfolio, Partners, Reviews, News](https://parsers.vc/fund/gtcr.com)
+  - [GTCR Fund XV Closes at $15.7 Billion After Seven-Month Raise – Securities.io](https://www.securities.io/gtcr-fund-xv-closes-at-15-7-billion-after-seven-month-raise)
 
-### Nurse Capital — Not specified ✅
-- **Manager:** Nurse Capital
-- **Strategy:** Venture capital — early-stage investments in nurse-led businesses
-- **Close date:** 2026-12-09
-- **Description:** Nurse Capital is a venture capital fund that focuses on investing in nurse innovators and their high-growth-potential businesses.
-- **Sources (3):**
-  - [NEW SURVEY DOCUMENTS U.S. PATENTS HELD BY NURSE INVENTORS](https://www.prnewswire.com/news-releases/new-survey-documents-us-patents-held-by-nurse-inventors-302961567.html)
-  - [Nurse Capital](https://tavily.com/knowledge/company/oHQnHilzf3tJ)
-  - [Investors should see nurses as assets, not liabilities, AONL members argue | AONL](https://www.aonl.org/news/Investors-should-see-nurses-as-assets-not-liabilities-AONL-members-argue)
-
-### Adams Street 2026 Global Fund Program — $1.1 Billion ✅
-- **Manager:** Adams Street Partners, LLC
-- **Strategy:** Private equity — early-stage venture capital and small/mid-market funds
+### Adams Street Global Fund — $1.1B ✅
+- **Manager:** Adams Street Partners
+- **Strategy:** Private equity
 - **Close date:** 2026-12-14
-- **Description:** The Adams Street 2026 Global Fund Program has held its final closing with $1.1 billion in committed capital, focusing on best-in-class private equity opportunities across various sectors and regions.
+- **Description:** Adams Street Partners has successfully raised $1.1 billion for its latest global fund, which will focus on various private equity investments.
 - **Sources (3):**
-  - [Adams Street Closes 2026 Global Fund Program With $1.1 Billion in Commitments](https://www.businesswire.com/news/home/20261214251523/en/Adams-Street-Closes-2026-Global-Fund-Program-With-$1.1-Billion-in-Commitments) [BROKEN LINK]
+  - [Adams Street raises $1.1 billion for private equity fund](https://www.chicagobusiness.com/banking-finance/ccb-adams-street-global-fund-raise-20261214) [BROKEN LINK]
   - [Adams Street Closes 2026 Global Fund Program with $1.1 Billion in Commitments](https://www.adamsstreetpartners.com/news/adams-street-closes-2026-global-fund-program-with-1-1-billion-in-commitments)
-  - [Adams Street Closes 2026 Global Fund Program With $1.1 Billion in Commitments](https://finance.yahoo.com/markets/stocks/articles/adams-street-closes-2026-global-140000980.html)
+  - [Adams Street Partners Closes 2026 Global Fund With $1.1B Commitments | Private Markets Wire posted on the topic | LinkedIn](https://www.linkedin.com/posts/privatemarketswire_adams-street-partners-closes-2026-global-activity-7538521279994200065-moyL)
 
 ## Upcoming Deadlines (1)
 
